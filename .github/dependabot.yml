@@ -13,12 +13,15 @@ updates:
       - dhi
     schedule:
       interval: 'daily'
-      time: '00:00'
+      time: '06:00'
       timezone: 'Europe/Oslo'
   - package-ecosystem: "github-actions"
     directory: ".github/workflows"
     schedule:
       interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Oslo"
     cooldown:
       exclude: # ikke cooldown for interne pakker
         - "kartverket/*"
