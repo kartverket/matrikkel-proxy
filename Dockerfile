@@ -1,4 +1,4 @@
-FROM dhi.io/httpd:2.4.71-debian13@sha256:cc2cdd58963ab43ac69f9054e9fdc59e1eb6a221583f990e89de3fe3f6ce23de
+FROM dhi.io/httpd:2.4.72-debian13@sha256:e13caeea0a6bff53e083eac410bd95b4566edfe1e2b204ca805cb8ba0d1a7597
 
 LABEL builder.cleanup.policy=matrikkelen
 
